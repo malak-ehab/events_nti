@@ -1,0 +1,19 @@
+body{
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+.bg-body-secondary{
+    border-bottom-left-radius:40px ;
+    height: 200px;
+}
+.card-img-top {
+    max-width: 40%;
+    max-height: 300px;
+}
+.card:hover .card-img-top {
+    max-width: 43%; 
+}
+.card{
+    border: none;
+}
